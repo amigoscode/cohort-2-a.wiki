@@ -1,16 +1,17 @@
 
 ## Introduction 
-This application will help any individual to easily find more local resources within their area.
+This application serves as a platform where donors and local disadvantage individuals can donate and receive goods in a more convenient fashion.
 
 
 ## Objective
-Our objective is to create a donation API that allows user to register to donate/find available resources. The API will provides features such as data retrieval, donation status.   
+Our objective is to create a donation API that allows user to register to donate/find available resources. The API will provides features such as donation exploration or goods donation to users.   
 
 
 ## Scope
 The scope of the donation resources API includes the following functionality:
 
-* Data Management
+* Donation Management
+
 * User management
 
 
@@ -19,28 +20,33 @@ The scope of the donation resources API includes the following functionality:
 
 * **Recipient**: A Recipient wants to see any available resources out there and reach out to the respective donor. They will use API retrieve information about all resource status and history. 
    
+* **Admin**: An admin wants to see all the available donations in the platform. Also, an admin wants to disable/enable accounts from either donors or recipients.
 
 
 ## Functional Requirements
 
-### Data Management
-* As a developer, I want to be able to add a new donation to the system by providing its unique identification number and location information.
+### Donation Management
+* As a donor, I want to be able to add a new donation to the system by providing its unique identification number and location information such as address, time updated.
 
-*  As a developer, I want to be able to retrieve a list of all donations in the system, so that I can view their current statuses.
+* As a donor, I want to be able to update a status of a donation (AVAILABLE/PENDING/TAKEN)
 
-* As a developer, I want to be able to update the information of an existing donation by providing its unique identification number, so that I can easily change status of the donation.
+* As a recipient, I want to retrieve ALL donations in the system, so that I can view their current statuses.
+
+* As a recipient, I want to retrieve specific donations based on keywords.
+
 
 
 ### User Management
-* As a developer, I want to be able to add a new user by providing the necessary information such as email, password, and name, so that the user can access the system's features.
-* As a developer, I want to be able to update an existing user's information by providing the user's ID and updated information, so that the user's information is accurate and up-to-date.
-* As a developer, I want to be able to retrieve a list of all users in the system, so that I can view and manage them.
-* As a developer, I want to be able to retrieve a single user's information by providing their ID, so that I can view and manage the user's details.
-* As a developer, I want to be able to login a user by providing their email and password, so that they can access the system's features.
-* As a developer, I want to be able to logout a user, so that they can no longer access the system's features.
-* As a developer, I want to be able to request a password reset for a user by providing their email, so that they can regain access to their account.
-* As a developer, I want to be able to reset a user's password by providing their email, so that they can regain access to their account.
 
+* As a donor, I want to be able to sign up for an account.
+
+* As a recipient I want to be able to sign up for an account.
+
+* As an admin, I want to retrieve all the users (donors and recipients)
+
+* As an admin, I want to retrieve a specific user
+
+* As an admin, I want to be able reset user password when needed
 
 ## Non-Functional Requirements:
 
