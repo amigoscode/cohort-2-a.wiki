@@ -1,52 +1,86 @@
 
 ## Introduction 
-This application serves as a platform where donors and local disadvantage individuals can donate and receive goods in a more convenient fashion.
+Platform that empowers users to donate and receive items to one another. Our user-friendly website provides a seamless experience for both administrators and customers, ensuring convenience and accessibility for all.
 
 
 ## Objective
-Our objective is to create a donation API that allows user to register to donate/find available resources. The API will provides features such as donation exploration or goods donation to users.   
+Our objective is to create a user-friendly platform that enables seamless donation of items. We aim to provide convenience for both administrators and customers, offering a diverse marketplace, facilitating donations, and prioritizing a user-friendly experience. Our goal is to foster a vibrant community and revolutionize the online marketplace experience.
+  
 
 
 ## Scope
 The scope of the donation resources API includes the following functionality:
 
-* Donation Management
 
-* User management
+* Donors / Recipients
+* Item Listing/ Search
+* User & Admin Dashboard
+* Notification
 
 
 ## User Personas
-* **Donor**: A Donor wants to donate (add an entry of resource) and inform the resource is gone (remove an entry) from data table. They will use the API to add, update, and delete resources, as well as retrieve information about their OWN resources (resources associated with their credential). 
 
-* **Recipient**: A Recipient wants to see any available resources out there and reach out to the respective donor. They will use API retrieve information about all resource status and history. 
-   
-* **Admin**: An admin wants to see all the available donations in the platform. Also, an admin wants to disable/enable accounts from either donors or recipients.
+* **Donor**: Responsible for providing the item and description as well as point of communication for a recipient.
 
+* **Recipient**: Values Convenience, Affordability, and a wide range of options. Easily discover and ask to receive items, while ensuring secure transactions.
+
+
+* **Admin**: Monitor the Users management
 
 ## Functional Requirements
 
-### Donation Management
-* As a donor, I want to be able to add a new donation to the system by providing its unique identification number and location information such as address, time updated.
+*  As an user I want to be able to sign up for an account
 
-* As a donor, I want to be able to update a status of a donation (AVAILABLE/PENDING/TAKEN)
+*  As an user, I want to be able to change my password.
 
-* As a recipient, I want to retrieve ALL donations in the system, so that I can view their current statuses.
+    ## Admin
 
-* As a recipient, I want to retrieve specific donations based on keywords.
+* As an admin, I want to enable/disable user (donor or recipient)
+
+* As an admin, I want to see how many users in the system.
+
+* As an admin, I want to see donor’s profile.
+
+* As an admin, I want to see recipient’s profile.
+
+* As an admin, I want to be able reset user password when needed.
+
+* As an admin, I want to validate if an item being posted by a donor is appropriate.
 
 
+    ## Donor
 
-### User Management
+* As a donor, I want to be able to add a new donation to the system.
 
-* As a donor, I want to be able to sign up for an account.
+* As a donor, I want to be able to confirm a donation was taken on a first come first serve basis.
 
-* As a recipient I want to be able to sign up for an account.
+* As a donor, I want to be able to receive a notification of a donation recipient request.
 
-* As an admin, I want to retrieve all the users (donors and recipients)
+* As a donor, I want to be able to “mark” as donated after request approval.
 
-* As an admin, I want to retrieve a specific user
+* As a donor, I want to be able to Edit/Update an existing donation.
 
-* As an admin, I want to be able reset user password when needed
+* As a donor, I want to be able to view “My” recent completed donations history.
+
+* As a donor, I want to remove/cancel a request for “My” donation. 
+
+    ## Recipient
+
+* As a recipient, I want to view ALL donations in the system
+
+* As a recipient, I want to request a certian donation from the list.
+
+* As a recipient, I want to be able to request a set of items, with one click or few clicks as possible. (Need additional discussion)
+
+* As a recipient, I want to receive a notification when approved for “MY” donation request.
+
+* As a recipient, I want to view “My” recent donation history.
+
+* As a recipient, I want to communicate with the donor/Some kind of communication (Need additional discussion)
+
+* As a recipient, I want to remove/cancel myself from a request of a donation. 
+
+
 
 ## Non-Functional Requirements:
 
